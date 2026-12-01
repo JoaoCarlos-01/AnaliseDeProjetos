@@ -13,4 +13,4 @@ spring:
   sql:
     init:
       mode: always
-      platform: postgresql
+      schema-locations: classpath:db/migration/V1__create_schema.sql
